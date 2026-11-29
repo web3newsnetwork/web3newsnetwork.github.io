@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridged token vs wrapped token difference: redemption</title>
+<meta name="description" content="Bridged token vs wrapped token difference comes down to backing and redemption: one contract releases same-chain collateral; a bridge relies on locked assets and validators.">
+<link rel="canonical" href="https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#171416">
+<meta name="author" content="The Chain Times Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Chain Times">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Bridged token vs wrapped token: follow the redemption path">
+<meta property="og:description" content="Bridged token vs wrapped token difference comes down to backing and redemption: one contract releases same-chain collateral; a bridge relies on locked assets and validators.">
+<meta property="og:url" content="https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/">
+<meta property="og:image" content="https://web3newsnetwork.github.io/assets/covers/bridged-token-vs-wrapped-token-follow-the-redemption-path-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bridged token vs wrapped token: follow the redemption path"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bridged token vs wrapped token: follow the redemption path">
+<meta name="twitter:description" content="Bridged token vs wrapped token difference comes down to backing and redemption: one contract releases same-chain collateral; a bridge relies on locked assets and validators.">
+<meta property="article:published_time" content="2026-11-29T05:02:03+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sa4aeef2f50.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Chain Times" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/#article",
+      "headline": "Bridged token vs wrapped token: follow the redemption path",
+      "isAccessibleForFree": true,
+      "description": "Bridged token vs wrapped token difference comes down to backing and redemption: one contract releases same-chain collateral; a bridge relies on locked assets and validators.",
+      "datePublished": "2026-11-29T05:02:03+00:00",
+      "dateModified": "2026-11-29T05:02:03+00:00",
+      "url": "https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/",
+      "mainEntityOfPage": {
+        "@id": "https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "wordCount": 473,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/bridged-token-vs-wrapped-token-follow-the-redemption-path-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/bridged-token-vs-wrapped-token-follow-the-redemption-path-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/bridged-token-vs-wrapped-token-follow-the-redemption-path-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://web3newsnetwork.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bridged token vs wrapped token: follow the redemption path",
+          "item": "https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://web3newsnetwork.github.io/#org",
+      "name": "Chain Times",
+      "url": "https://web3newsnetwork.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://web3newsnetwork.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://web3newsnetwork.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://web3newsnetwork.github.io/editorial-standards/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://web3newsnetwork.github.io/#website",
+      "name": "Chain Times",
+      "url": "https://web3newsnetwork.github.io/",
+      "publisher": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Chain Times reports crypto news: bitcoin and ether markets, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/#webpage",
+      "url": "https://web3newsnetwork.github.io/bridged-token-vs-wrapped-token-follow-the-redemption-path/",
+      "name": "Bridged token vs wrapped token difference: redemption",
+      "isPartOf": {
+        "@id": "https://web3newsnetwork.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s91f501b" href="#main">Jump to content</a>
+<header class="see39a6b">
+  <div class="s2b8c4a7">
+    <a class="s375eb52" href="/">Chain Times</a>
+    <p class="sa6c60b8">Markets, protocols, policy and people</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="sef19a22 s63350db">
+  <header class="s901e734">
+    <h1 class="s4461244">Bridged token vs wrapped token: follow the redemption path</h1>
+<p class="s9a5d2e1">Bridged token vs wrapped token difference comes down to backing and redemption: one contract releases same-chain collateral; a bridge relies on locked assets and validators.</p>    <p class="s773b284 s4eb3337"><span class="se875914">The Chain Times Desk</span><time datetime="2026-11-29T05:02:03+00:00">Nov 29, 2026 · 05:02 UTC</time><span>3 min read</span></p>
+  </header>
+  <figure class="s5437be8"><img fetchpriority="high" class="saa322e4" src="/assets/covers/bridged-token-vs-wrapped-token-follow-the-redemption-path.jpg" alt="Bridged token vs wrapped token: follow the redemption path" width="1200" height="630"></figure>
+  <div class="s63a7d57"><p>A wrapped token is backed by an asset held in its own contract on the same chain; a bridged token is minted on another chain against assets locked by a bridge. That difference tells you who must act when you redeem.</p>
+<ul>
+<li>Wrapped: deposit an asset into a contract, then redeem through that contract.</li>
+<li>Bridged: lock assets on the origin chain, then rely on the bridge to release them after a withdrawal.</li>
+</ul>
+<p>WETH9 shows same-chain wrapping: its Ethereum contract mints WETH when a user calls <em>deposit()</em> with ETH and burns WETH on <em>withdraw()</em>. WXDAI follows the same deposit-and-withdraw pattern in one contract on Gnosis Chain.</p>
+<p>For a cross-chain case, USDC bridged by Gnosis Bridge is a Gnosis Chain copy backed by USDC locked on Ethereum. Omnibridge mints these tokens on Gnosis Chain only after its mediator receives validator-confirmed messages. The Gnosis Chain docs describe this lock-and-mint model. <a href="https://keyvault-8fz.pages.dev/gnosis-bridge-gas-eth-and-xdai-by-transfer-step/" rel="noopener">omnibridge vs xdai bridge</a> names a comparison that matters here: Gnosis Bridge uses a mediator and validators to connect the two chains.</p>
+<h2>Redemption depends on where the backing sits</h2>
+<p>With WETH9 or WXDAI, unwrapping is a call to the contract that holds the backing on that same chain. The contract burns the wrapped token and returns the deposited asset.</p>
+<p>A bridged token has a longer trust path. Its backing stays in a bridge contract on the origin chain. To redeem, the holder starts a withdrawal, and validators sign or confirm the cross-chain message that lets the bridge release the locked asset. The destination token’s contract and bridge mediator determine which tokens can be minted.</p>
+<p>That is why “wrapped” in a token’s name does not settle its classification. WBTC is called wrapped Bitcoin, but the WBTC whitepaper describes BTC held by custodians while WBTC is issued on another chain. Its backing and redemption path depend on those custodians. In this respect, WBTC behaves like a bridged representation. Classify it by who can mint and redeem it, not by the word “wrapped.”</p>
+<h2>Can a token be both bridged and wrapped?</h2>
+<p>Yes. A token can be bridged to a chain and then wrapped again by a local contract. The first step creates a cross-chain representation; the second exchanges that representation for a same-chain token. Each step adds its own contract and redemption path, so trace both before deciding what backs the final token.</p>
+<h2>Is WXDAI a bridged token?</h2>
+<p>WXDAI is a same-chain wrapped token: its contract mints on <em>deposit()</em> and burns on <em>withdraw()</em>. It wraps xDai within Gnosis Chain rather than representing assets locked on Ethereum by a bridge.</p>
+<p>To classify another token, open its contract on GnosisScan and inspect the minter or owner. A bridge mediator with mint authority points to a bridged token; a deposit-and-withdraw contract that holds the backing points to same-chain wrapping. Then follow the withdrawal path to see who must release the asset.</p></div>
+  <section class="sbb3954b">
+    <h2 class="s19e55ca">More stories</h2>
+    <ol class="sd79273a">
+      <li class="sfe70eee"><span class="s5bcb35e">01</span><a href="/who-can-change-defi-lending-protocol-parameters-and-how/">Who Can Change DeFi Lending Protocol Parameters—and How</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">02</span><a href="/what-is-a-dapp-make-your-first-swap-on-tron/">What Is a dApp? Make Your First Swap on TRON</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">03</span><a href="/debridge-and-across-quote-differences-how-routes-price-eth/">deBridge and Across quote differences: how routes price ETH</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">04</span><a href="/how-does-a-bridge-aggregator-choose-the-best-route-price-time-and-step/">How does a bridge aggregator choose the best route? Price, time and steps</a></li>
+    </ol>
+  </section>
+</article>
+</main>
+
+<footer class="s76f0212">
+  <div class="s76321d3">
+    <p class="s90a3bbc">Chain Times</p>
+    <nav class="s3d71935" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-standards/">Editorial standards</a></li>      </ul>
+    </nav>
+    <p class="s837b768">Published for information only; not financial advice.</p>
+    <p class="s7778c80">© 2026 Chain Times</p>
+  </div>
+</footer>
+</body>
+</html>
