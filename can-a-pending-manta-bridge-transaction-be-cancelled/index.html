@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a pending Manta Bridge transaction be cancelled?</title>
+<meta name="description" content="Can a pending Manta Bridge transaction be cancelled? It depends on source-chain inclusion: replace an unconfirmed submission or track a transfer already in progress.">
+<link rel="canonical" href="https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#171416">
+<meta name="author" content="The Chain Times Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Chain Times">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Can a pending Manta Bridge transaction be cancelled?">
+<meta property="og:description" content="Can a pending Manta Bridge transaction be cancelled? It depends on source-chain inclusion: replace an unconfirmed submission or track a transfer already in progress.">
+<meta property="og:url" content="https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/">
+<meta property="og:image" content="https://web3newsnetwork.github.io/assets/covers/can-a-pending-manta-bridge-transaction-be-cancelled-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Can a pending Manta Bridge transaction be cancelled?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can a pending Manta Bridge transaction be cancelled?">
+<meta name="twitter:description" content="Can a pending Manta Bridge transaction be cancelled? It depends on source-chain inclusion: replace an unconfirmed submission or track a transfer already in progress.">
+<meta property="article:published_time" content="2026-12-03T01:38:13+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sa4aeef2f50.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Chain Times" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/#article",
+      "headline": "Can a pending Manta Bridge transaction be cancelled?",
+      "isAccessibleForFree": true,
+      "description": "Can a pending Manta Bridge transaction be cancelled? It depends on source-chain inclusion: replace an unconfirmed submission or track a transfer already in progress.",
+      "datePublished": "2026-12-03T01:38:13+00:00",
+      "dateModified": "2026-12-03T01:38:13+00:00",
+      "url": "https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/",
+      "mainEntityOfPage": {
+        "@id": "https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "wordCount": 433,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/can-a-pending-manta-bridge-transaction-be-cancelled-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/can-a-pending-manta-bridge-transaction-be-cancelled-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/can-a-pending-manta-bridge-transaction-be-cancelled-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://web3newsnetwork.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Can a pending Manta Bridge transaction be cancelled?",
+          "item": "https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://web3newsnetwork.github.io/#org",
+      "name": "Chain Times",
+      "url": "https://web3newsnetwork.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://web3newsnetwork.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://web3newsnetwork.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://web3newsnetwork.github.io/editorial-standards/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://web3newsnetwork.github.io/#website",
+      "name": "Chain Times",
+      "url": "https://web3newsnetwork.github.io/",
+      "publisher": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Chain Times reports crypto news: bitcoin and ether markets, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/#webpage",
+      "url": "https://web3newsnetwork.github.io/can-a-pending-manta-bridge-transaction-be-cancelled/",
+      "name": "Can a pending Manta Bridge transaction be cancelled?",
+      "isPartOf": {
+        "@id": "https://web3newsnetwork.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s91f501b" href="#main">Jump to content</a>
+<header class="see39a6b">
+  <div class="s2b8c4a7">
+    <a class="s375eb52" href="/">Chain Times</a>
+    <p class="sa6c60b8">Markets, protocols, policy and people</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="sef19a22 s63350db">
+  <header class="s901e734">
+    <h1 class="s4461244">Can a pending Manta Bridge transaction be cancelled?</h1>
+<p class="s9a5d2e1">Can a pending Manta Bridge transaction be cancelled? It depends on source-chain inclusion: replace an unconfirmed submission or track a transfer already in progress.</p>    <p class="s773b284 s4eb3337"><span class="se875914">The Chain Times Desk</span><time datetime="2026-12-03T01:38:13+00:00">Dec 3, 2026 · 01:38 UTC</time><span>3 min read</span></p>
+  </header>
+  <figure class="s5437be8"><img fetchpriority="high" class="saa322e4" src="/assets/covers/can-a-pending-manta-bridge-transaction-be-cancelled.jpg" alt="Can a pending Manta Bridge transaction be cancelled?" width="1200" height="630"></figure>
+  <div class="s63a7d57"><p>A pending Manta Bridge transfer can be cancelled only while its Ethereum source transaction is unconfirmed; once included, follow the transfer through its remaining stages. Use this checklist to identify the stage and choose an action.</p>
+<ul>
+<li>Find the original transaction hash and see whether Ethereum has included it.</li>
+<li>For an included transaction, keep its record and track the bridge stages.</li>
+<li>For an unconfirmed transaction, choose Cancel to stop it or Speed up to proceed.</li>
+</ul>
+<h2>What stage is your Manta Bridge transfer at?</h2>
+<p>The source transaction’s status determines whether a wallet replacement can still compete. Find the original hash in MetaMask and look for its Transaction receipt, the record created after a transaction is included on-chain. A pending status means the source transaction has not been included; a receipt means the source action has happened.</p>
+<p>For a transfer already submitted, open <a href="https://mantabridge.dev" rel="noopener">Manta Bridge</a> to track its record and remaining stages; the Manta Pacific bridge lets you follow an initiated transfer through completion. An Ethereum receipt means wallet cancellation can no longer reverse the bridge action. A native withdrawal that has already been initiated also cannot be cancelled, according to the Bridge FAQ. Track it through the Manta Bridge record and complete the steps still required.</p>
+<p>A transfer can be pending in a wallet while the bridge itself has not started processing it. Keep the original hash with the transfer record, so you can distinguish that source submission from destination-side processing or a withdrawal in progress.</p>
+<h2>When can you cancel or speed up a Manta Bridge transaction?</h2>
+<p>For an unconfirmed Ethereum submission, Cancel and Speed up both send a replacement transaction with the same Nonce, the account’s transaction sequence number. Cancel tries to replace the original so it does not execute; Speed up uses a higher fee to try to get the original action included sooner. MetaMask’s replacement guide explains that the replacement must be included before the original to succeed.</p>
+<p>Choose Cancel when you no longer want the pending submission to execute. Choose Speed up when you still want that transfer to proceed. Either replacement can lose the race if the original transaction is included first. An earlier pending Nonce can also block later transactions from being processed, so resolve the earliest pending one before acting on later submissions.</p>
+<p>Do not submit the same deposit again with a new Nonce to try to cancel the first one. A new Nonce creates a separate transaction, which can result in a second transfer if it is included. Keep the original transfer record while you wait for a replacement or follow a transfer that has already started.</p></div>
+  <section class="sbb3954b">
+    <h2 class="s19e55ca">More stories</h2>
+    <ol class="sd79273a">
+      <li class="sfe70eee"><span class="s5bcb35e">01</span><a href="/cftc-approves-backpacks-blockchain-derivatives-exchange-and-clearingho/">CFTC approves Backpack’s blockchain derivatives exchange and clearinghouse</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">02</span><a href="/coinbase-wallet-adds-usdc-paycheck-deposits-for-u-s-users/">Coinbase Wallet adds USDC paycheck deposits for U.S. users</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">03</span><a href="/what-is-impermanent-loss-after-a-pool-rebalances/">What Is Impermanent Loss After a Pool Rebalances?</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">04</span><a href="/sberbank-adds-crypto-wallet-to-app-ahead-of-dec-1-trading/">Sberbank adds crypto wallet to app ahead of Dec. 1 trading</a></li>
+    </ol>
+  </section>
+</article>
+</main>
+
+<footer class="s76f0212">
+  <div class="s76321d3">
+    <p class="s90a3bbc">Chain Times</p>
+    <nav class="s3d71935" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-standards/">Editorial standards</a></li>      </ul>
+    </nav>
+    <p class="s837b768">Published for information only; not financial advice.</p>
+    <p class="s7778c80">© 2026 Chain Times</p>
+  </div>
+</footer>
+</body>
+</html>
