@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERC-721 token approval vs operator approval | Chain Times</title>
+<meta name="description" content="ERC-721 token approval covers one NFT ID; operator approval covers the owner’s NFTs in that collection contract.">
+<link rel="canonical" href="https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#171416">
+<meta name="author" content="The Chain Times Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Chain Times">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="ERC-721 token approval vs operator approval: which NFTs can each transfer?">
+<meta property="og:description" content="ERC-721 token approval covers one NFT ID; operator approval covers the owner’s NFTs in that collection contract.">
+<meta property="og:url" content="https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/">
+<meta property="og:image" content="https://web3newsnetwork.github.io/assets/covers/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ERC-721 token approval vs operator approval: which NFTs can each transfer?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ERC-721 token approval vs operator approval: which NFTs can each transfer?">
+<meta name="twitter:description" content="ERC-721 token approval covers one NFT ID; operator approval covers the owner’s NFTs in that collection contract.">
+<meta property="article:published_time" content="2026-12-09T07:49:03+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/sa4aeef2f50.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Chain Times" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/#article",
+      "headline": "ERC-721 token approval vs operator approval: which NFTs can each transfer?",
+      "isAccessibleForFree": true,
+      "description": "ERC-721 token approval covers one NFT ID; operator approval covers the owner’s NFTs in that collection contract.",
+      "datePublished": "2026-12-09T07:49:03+00:00",
+      "dateModified": "2026-12-09T07:49:03+00:00",
+      "url": "https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/",
+      "mainEntityOfPage": {
+        "@id": "https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "wordCount": 366,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3newsnetwork.github.io/assets/covers/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://web3newsnetwork.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ERC-721 token approval vs operator approval: which NFTs can each transfer?",
+          "item": "https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://web3newsnetwork.github.io/#org",
+      "name": "Chain Times",
+      "url": "https://web3newsnetwork.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://web3newsnetwork.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://web3newsnetwork.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://web3newsnetwork.github.io/editorial-standards/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://web3newsnetwork.github.io/#website",
+      "name": "Chain Times",
+      "url": "https://web3newsnetwork.github.io/",
+      "publisher": {
+        "@id": "https://web3newsnetwork.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Chain Times reports crypto news: bitcoin and ether markets, exchanges, DeFi protocols, stablecoins, regulation, security incidents and network upgrades."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/#webpage",
+      "url": "https://web3newsnetwork.github.io/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf/",
+      "name": "ERC-721 token approval vs operator approval | Chain Times",
+      "isPartOf": {
+        "@id": "https://web3newsnetwork.github.io/#website"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s91f501b" href="#main">Jump to content</a>
+<header class="see39a6b">
+  <div class="s2b8c4a7">
+    <a class="s375eb52" href="/">Chain Times</a>
+    <p class="sa6c60b8">Markets, protocols, policy and people</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="sef19a22 s63350db">
+  <header class="s901e734">
+    <h1 class="s4461244">ERC-721 token approval vs operator approval: which NFTs can each transfer?</h1>
+<p class="s9a5d2e1">ERC-721 token approval covers one NFT ID; operator approval covers the owner’s NFTs in that collection contract.</p>    <p class="s773b284 s4eb3337"><span class="se875914">The Chain Times Desk</span><time datetime="2026-12-09T07:49:03+00:00">Dec 9, 2026 · 07:49 UTC</time><span>2 min read</span></p>
+  </header>
+  <figure class="s5437be8"><img fetchpriority="high" class="saa322e4" src="/assets/covers/erc-721-token-approval-vs-operator-approval-which-nfts-can-each-transf.jpg" alt="ERC-721 token approval vs operator approval: which NFTs can each transfer?" width="1200" height="630"></figure>
+  <div class="s63a7d57"><p>ERC-721 token approval authorizes an address to transfer one NFT ID, while operator approval covers all NFTs held by the owner in that collection contract. The collection contract stores and checks these permissions separately.</p>
+<p>Imagine an owner holds gallery NFTs #17 and #18 in the same collection. The owner calls <code>approve(address,uint256)</code> for a broker and NFT #17. That broker gets permission for #17; NFT #18 is not covered by that token approval.</p>
+<h2>Token approval covers one NFT ID</h2>
+<p>The collection contract records the approved address for a specific NFT ID. A marketplace or broker with that approval can initiate a transfer of that NFT, subject to the contract’s transfer rules. The owner can check the address recorded for an ID with <code>getApproved</code>.</p>
+<p>Operator approval uses a different permission path. The owner calls <code>setApprovalForAll(operator,true)</code> to authorize an operator for all NFTs the owner holds in that collection contract. In the gallery example, that covers both #17 and #18. The owner can check this status with <code>isApprovedForAll</code>.</p>
+<p>For a transfer, the collection contract evaluates whether the proposed transferring address has token approval for that NFT ID or operator approval from its owner. Each collection contract keeps its own permissions, so approval in one gallery collection does not cover NFTs in another.</p>
+<h2>Check both permissions when revoking</h2>
+<p>Revoking token approval changes that permission while ownership stays the same. But clearing the broker’s approval for #17 does not remove a separate operator approval the owner granted to the same address. That operator may still have permission to transfer #17 through the collection-wide path.</p>
+<p>When reviewing a revoke, check the state for both paths: <code>getApproved</code> for the NFT ID and <code>isApprovedForAll</code> for the owner and operator. Revoke.cash is one example of an approval review tool; an owner can <a href="https://revokecash.io" rel="noopener">revokecash tutorial</a> to review and remove permissions. The key question is whether the address remains approved for that NFT through either permission.</p>
+<p>Use the permission state that matches what you want to change:</p>
+<ul>
+<li>For one NFT, inspect its <code>getApproved</code> address.</li>
+<li>For an operator, inspect <code>isApprovedForAll</code> for that collection.</li>
+<li>After a revoke, confirm the relevant permission state changed.</li>
+</ul>
+<p>Then decide whether the remaining authorization matches the transfer access you intend to grant.</p></div>
+  <section class="sbb3954b">
+    <h2 class="s19e55ca">More stories</h2>
+    <ol class="sd79273a">
+      <li class="sfe70eee"><span class="s5bcb35e">01</span><a href="/proto-raises-5-million-for-leveraged-solana-markets-on-company-metrics/">Proto raises $5 million for leveraged Solana markets on company metrics</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">02</span><a href="/cross-chain-bridge-aggregator-security-comparison-what-to-check/">Cross chain bridge aggregator security comparison: what to check</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">03</span><a href="/opensea-adds-collector-crypt-card-packs-backed-by-graded-cards/">OpenSea adds Collector Crypt card packs backed by graded cards</a></li>
+      <li class="sfe70eee"><span class="s5bcb35e">04</span><a href="/which-beefy-app-alternatives-fit-fixed-yield-9-options/">Which Beefy app alternatives fit fixed yield? 9 options</a></li>
+    </ol>
+  </section>
+</article>
+</main>
+
+<footer class="s76f0212">
+  <div class="s76321d3">
+    <p class="s90a3bbc">Chain Times</p>
+    <nav class="s3d71935" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">Archive</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-standards/">Editorial standards</a></li>      </ul>
+    </nav>
+    <p class="s837b768">Published for information only; not financial advice.</p>
+    <p class="s7778c80">© 2026 Chain Times</p>
+  </div>
+</footer>
+</body>
+</html>
